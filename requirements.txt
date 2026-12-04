@@ -1,0 +1,10 @@
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+conllu==6.1.1
+numpy==1.26.4
+pandas==2.2.1
+matplotlib==3.8.3
+torch==2.2.2+cpu
+gensim==4.4.0
+scipy==1.17.1

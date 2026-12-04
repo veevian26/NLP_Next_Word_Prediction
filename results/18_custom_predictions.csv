@@ -1,0 +1,176 @@
+﻿Example,Input,Model context,Unknown words,Context seen,Generalization category,Expected target,Encoded target,Model,Rank,Predicted token,Score,Score type,Expected target rank,Expected target probability,Expected target reranking score,Top-1 hit,Top-5 hit
+1,i want to become rich,become rich,,False,,,,A_Unigram,1,<EOS>,0.057966052408177815,probability,,,,,
+1,i want to become rich,become rich,,False,,,,A_Unigram,2,the,0.04185994156023845,probability,,,,,
+1,i want to become rich,become rich,,False,,,,A_Unigram,3,.,0.039875991388812024,probability,,,,,
+1,i want to become rich,become rich,,False,,,,A_Unigram,4,<UNK>,0.03482934745393061,probability,,,,,
+1,i want to become rich,become rich,,False,,,,A_Unigram,5,",",0.032503013446773386,probability,,,,,
+1,i want to become rich,become rich,,False,,,,A1_Bigram,1,",",0.02148813341885824,probability,,,,,
+1,i want to become rich,become rich,,False,,,,A1_Bigram,2,in,0.02148813341885824,probability,,,,,
+1,i want to become rich,become rich,,False,,,,A1_Bigram,3,<UNK>,0.010797519777635236,probability,,,,,
+1,i want to become rich,become rich,,False,,,,A1_Bigram,4,and,0.010797519777635236,probability,,,,,
+1,i want to become rich,become rich,,False,,,,A1_Bigram,5,made,0.010797519777635236,probability,,,,,
+1,i want to become rich,become rich,,False,,,,A2_Trigram,1,<UNK>,0.00011690437222352116,probability,,,,,
+1,i want to become rich,become rich,,False,,,,A2_Trigram,2,<EOS>,0.00011690437222352116,probability,,,,,
+1,i want to become rich,become rich,,False,,,,A2_Trigram,3,<NUM>,0.00011690437222352116,probability,,,,,
+1,i want to become rich,become rich,,False,,,,A2_Trigram,4,<URL>,0.00011690437222352116,probability,,,,,
+1,i want to become rich,become rich,,False,,,,A2_Trigram,5,the,0.00011690437222352116,probability,,,,,
+1,i want to become rich,become rich,,False,,,,A3_Interpolation,1,",",0.022655474522569313,probability,,,,,
+1,i want to become rich,become rich,,False,,,,A3_Interpolation,2,<EOS>,0.017465649841523035,probability,,,,,
+1,i want to become rich,become rich,,False,,,,A3_Interpolation,3,in,0.017217199761886234,probability,,,,,
+1,i want to become rich,become rich,,False,,,,A3_Interpolation,4,<UNK>,0.01693900653998268,probability,,,,,
+1,i want to become rich,become rich,,False,,,,A3_Interpolation,5,and,0.013424178505781816,probability,,,,,
+1,i want to become rich,become rich,,False,,,,B_Random,1,.,0.24479547142982483,probability,,,,,
+1,i want to become rich,become rich,,False,,,,B_Random,2,",",0.12957561016082764,probability,,,,,
+1,i want to become rich,become rich,,False,,,,B_Random,3,to,0.04020455479621887,probability,,,,,
+1,i want to become rich,become rich,,False,,,,B_Random,4,of,0.03900798782706261,probability,,,,,
+1,i want to become rich,become rich,,False,,,,B_Random,5,and,0.03821791708469391,probability,,,,,
+1,i want to become rich,become rich,,False,,,,C_Word2Vec,1,",",0.16503047943115234,probability,,,,,
+1,i want to become rich,become rich,,False,,,,C_Word2Vec,2,in,0.14783906936645508,probability,,,,,
+1,i want to become rich,become rich,,False,,,,C_Word2Vec,3,.,0.13546127080917358,probability,,,,,
+1,i want to become rich,become rich,,False,,,,C_Word2Vec,4,and,0.10490741580724716,probability,,,,,
+1,i want to become rich,become rich,,False,,,,C_Word2Vec,5,to,0.0416748970746994,probability,,,,,
+1,i want to become rich,become rich,,False,,,,C_With_Reranking,1,",",0.05113047550428592,reranking_score,,,,,
+1,i want to become rich,become rich,,False,,,,C_With_Reranking,2,in,0.043341573682800005,reranking_score,,,,,
+1,i want to become rich,become rich,,False,,,,C_With_Reranking,3,.,0.03672315939040536,reranking_score,,,,,
+1,i want to become rich,become rich,,False,,,,C_With_Reranking,4,and,0.03172082596607489,reranking_score,,,,,
+1,i want to become rich,become rich,,False,,,,C_With_Reranking,5,<UNK>,0.020603721424183943,reranking_score,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A_Unigram,1,<EOS>,0.057966052408177815,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A_Unigram,2,the,0.04185994156023845,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A_Unigram,3,.,0.039875991388812024,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A_Unigram,4,<UNK>,0.03482934745393061,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A_Unigram,5,",",0.032503013446773386,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A1_Bigram,1,.,0.02993833300179033,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A1_Bigram,2,of,0.019992042967972943,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A1_Bigram,3,marketing,0.019992042967972943,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A1_Bigram,4,<NUM>,0.01004575293415556,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A1_Bigram,5,and,0.01004575293415556,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A2_Trigram,1,<UNK>,0.00011690437222352116,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A2_Trigram,2,<EOS>,0.00011690437222352116,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A2_Trigram,3,<NUM>,0.00011690437222352116,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A2_Trigram,4,<URL>,0.00011690437222352116,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A2_Trigram,5,the,0.00011690437222352116,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A3_Interpolation,1,.,0.02993748765494016,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A3_Interpolation,2,<EOS>,0.0174611838998786,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A3_Interpolation,3,of,0.017031516262093902,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A3_Interpolation,4,and,0.01297311839969401,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A3_Interpolation,5,the,0.01262935064549679,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,B_Random,1,.,0.11613272875547409,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,B_Random,2,",",0.09282372891902924,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,B_Random,3,<EOS>,0.054108601063489914,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,B_Random,4,and,0.052865058183670044,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,B_Random,5,in,0.050171561539173126,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,C_Word2Vec,1,.,0.09270147979259491,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,C_Word2Vec,2,",",0.07431556284427643,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,C_Word2Vec,3,of,0.04611971229314804,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,C_Word2Vec,4,and,0.043284617364406586,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,C_Word2Vec,5,in,0.04112657904624939,probability,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,C_With_Reranking,1,.,0.042490286082471115,reranking_score,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,C_With_Reranking,2,of,0.02284915546830473,reranking_score,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,C_With_Reranking,3,",",0.022720930338021104,reranking_score,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,C_With_Reranking,4,and,0.019035418192636527,reranking_score,,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,C_With_Reranking,5,<EOS>,0.018930949233364375,reranking_score,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A_Unigram,1,<EOS>,0.057966052408177815,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A_Unigram,2,the,0.04185994156023845,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A_Unigram,3,.,0.039875991388812024,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A_Unigram,4,<UNK>,0.03482934745393061,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A_Unigram,5,",",0.032503013446773386,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A1_Bigram,1,.,0.020397807996752584,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A1_Bigram,2,the,0.010249644814288613,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A1_Bigram,3,of,0.010249644814288613,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A1_Bigram,4,is,0.010249644814288613,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A1_Bigram,5,that,0.010249644814288613,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A2_Trigram,1,<UNK>,0.00011690437222352116,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A2_Trigram,2,<EOS>,0.00011690437222352116,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A2_Trigram,3,<NUM>,0.00011690437222352116,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A2_Trigram,4,<URL>,0.00011690437222352116,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A2_Trigram,5,the,0.00011690437222352116,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A3_Interpolation,1,.,0.02421317265191751,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A3_Interpolation,2,the,0.018719459793867056,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A3_Interpolation,3,<EOS>,0.01746239513877048,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A3_Interpolation,4,of,0.011186077369883302,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A3_Interpolation,5,<UNK>,0.01052138365249632,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,B_Random,1,",",0.039049550890922546,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,B_Random,2,and,0.038652900606393814,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,B_Random,3,.,0.03203040361404419,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,B_Random,4,in,0.0314614400267601,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,B_Random,5,than,0.024483975023031235,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,C_Word2Vec,1,.,0.05316826328635216,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,C_Word2Vec,2,and,0.04817337170243263,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,C_Word2Vec,3,",",0.043787334114313126,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,C_Word2Vec,4,<UNK>,0.043331462889909744,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,C_Word2Vec,5,of,0.03147777542471886,probability,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,C_With_Reranking,1,.,0.030004190778804445,reranking_score,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,C_With_Reranking,2,<EOS>,0.018886096036219706,reranking_score,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,C_With_Reranking,3,<UNK>,0.017083399499979005,reranking_score,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,C_With_Reranking,4,",",0.01661625358314195,reranking_score,,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,C_With_Reranking,5,of,0.015244416980850413,reranking_score,,,,,
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A_Unigram,1,<EOS>,0.057966052408177815,probability,2469.0,3.752151624447144e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A_Unigram,2,the,0.04185994156023845,probability,2469.0,3.752151624447144e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A_Unigram,3,.,0.039875991388812024,probability,2469.0,3.752151624447144e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A_Unigram,4,<UNK>,0.03482934745393061,probability,2469.0,3.752151624447144e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A_Unigram,5,",",0.032503013446773386,probability,2469.0,3.752151624447144e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A1_Bigram,1,a,0.10899330947564959,probability,2479.0,7.779679477205538e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A1_Bigram,2,<UNK>,0.03897619418079974,probability,2479.0,7.779679477205538e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A1_Bigram,3,an,0.01563715574918313,probability,2479.0,7.779679477205538e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A1_Bigram,4,the,0.007857476271977594,probability,2479.0,7.779679477205538e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A1_Bigram,5,.,0.007857476271977594,probability,2479.0,7.779679477205538e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A2_Trigram,1,a,0.13748797581420913,probability,2471.0,6.87096330905593e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A2_Trigram,2,the,0.06877834272364984,probability,2471.0,6.87096330905593e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A2_Trigram,3,more,0.06877834272364984,probability,2471.0,6.87096330905593e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A2_Trigram,4,apparent,0.06877834272364984,probability,2471.0,6.87096330905593e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A2_Trigram,5,economically,0.06877834272364984,probability,2471.0,6.87096330905593e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A3_Interpolation,1,a,0.08438325595349194,probability,2479.0,6.480549504563059e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A3_Interpolation,2,<UNK>,0.033841391707968085,probability,2479.0,6.480549504563059e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A3_Interpolation,3,the,0.024150302503623076,probability,2479.0,6.480549504563059e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A3_Interpolation,4,<EOS>,0.017443364762625632,probability,2479.0,6.480549504563059e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A3_Interpolation,5,.,0.01668415414313922,probability,2479.0,6.480549504563059e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,B_Random,1,a,0.09952107816934586,probability,2341.0,5.138440974405967e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,B_Random,2,the,0.09667164087295532,probability,2341.0,5.138440974405967e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,B_Random,3,my,0.026117676869034767,probability,2341.0,5.138440974405967e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,B_Random,4,his,0.02171836793422699,probability,2341.0,5.138440974405967e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,B_Random,5,<UNK>,0.020315594971179962,probability,2341.0,5.138440974405967e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,C_Word2Vec,1,a,0.19988492131233215,probability,416.0,0.00023581246205139905,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,C_Word2Vec,2,the,0.09403492510318756,probability,416.0,0.00023581246205139905,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,C_Word2Vec,3,<UNK>,0.03732380270957947,probability,416.0,0.00023581246205139905,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,C_Word2Vec,4,an,0.023285167291760445,probability,416.0,0.00023581246205139905,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,C_Word2Vec,5,its,0.01699095405638218,probability,416.0,0.00023581246205139905,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,C_With_Reranking,1,a,0.10748358902525999,reranking_score,416.0,,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,C_With_Reranking,2,the,0.03812722702353598,reranking_score,416.0,,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,C_With_Reranking,3,<UNK>,0.03453787390829036,reranking_score,416.0,,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,C_With_Reranking,4,an,0.012719931277400967,reranking_score,416.0,,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,C_With_Reranking,5,and,0.008324655405247836,reranking_score,416.0,,,False,False
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A_Unigram,1,<EOS>,0.057966052408177815,probability,130.0,0.0008536144945617253,,False,False
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A_Unigram,2,the,0.04185994156023845,probability,130.0,0.0008536144945617253,,False,False
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A_Unigram,3,.,0.039875991388812024,probability,130.0,0.0008536144945617253,,False,False
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A_Unigram,4,<UNK>,0.03482934745393061,probability,130.0,0.0008536144945617253,,False,False
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A_Unigram,5,",",0.032503013446773386,probability,130.0,0.0008536144945617253,,False,False
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A1_Bigram,1,day,0.08272191794977782,probability,2.0,0.06722124625400433,,False,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A1_Bigram,2,year,0.06722124625400433,probability,2.0,0.06722124625400433,,False,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A1_Bigram,3,week,0.056887465123488676,probability,2.0,0.06722124625400433,,False,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A1_Bigram,4,to,0.04655368399297302,probability,2.0,0.06722124625400433,,False,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A1_Bigram,5,time,0.03105301229719954,probability,2.0,0.06722124625400433,,False,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A2_Trigram,1,<UNK>,0.00011690437222352116,probability,131.0,0.00011690437222352116,,False,False
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A2_Trigram,2,<EOS>,0.00011690437222352116,probability,131.0,0.00011690437222352116,,False,False
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A2_Trigram,3,<NUM>,0.00011690437222352116,probability,131.0,0.00011690437222352116,,False,False
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A2_Trigram,4,<URL>,0.00011690437222352116,probability,131.0,0.00011690437222352116,,False,False
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A2_Trigram,5,the,0.00011690437222352116,probability,131.0,0.00011690437222352116,,False,False
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A3_Interpolation,1,day,0.049888262043725054,probability,2.0,0.04060052253799346,,False,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A3_Interpolation,2,year,0.04060052253799346,probability,2.0,0.04060052253799346,,False,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A3_Interpolation,3,to,0.03504109563064793,probability,2.0,0.04060052253799346,,False,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A3_Interpolation,4,week,0.03427080462864065,probability,2.0,0.04060052253799346,,False,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A3_Interpolation,5,time,0.019202099388631644,probability,2.0,0.04060052253799346,,False,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,B_Random,1,year,0.15959742665290833,probability,1.0,0.15959742665290833,,True,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,B_Random,2,week,0.1486501842737198,probability,1.0,0.15959742665290833,,True,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,B_Random,3,<NUM>,0.07417702674865723,probability,1.0,0.15959742665290833,,True,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,B_Random,4,day,0.06668223440647125,probability,1.0,0.15959742665290833,,True,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,B_Random,5,",",0.027602998539805412,probability,1.0,0.15959742665290833,,True,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,C_Word2Vec,1,day,0.16287194192409515,probability,3.0,0.11228703707456589,,False,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,C_Word2Vec,2,week,0.12832531332969666,probability,3.0,0.11228703707456589,,False,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,C_Word2Vec,3,year,0.11228703707456589,probability,3.0,0.11228703707456589,,False,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,C_Word2Vec,4,.,0.047681521624326706,probability,3.0,0.11228703707456589,,False,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,C_Word2Vec,5,",",0.04297586902976036,probability,3.0,0.11228703707456589,,False,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,C_With_Reranking,1,day,0.07248499801979907,reranking_score,2.0,,0.05493782544530795,False,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,C_With_Reranking,2,year,0.05493782544530795,reranking_score,2.0,,0.05493782544530795,False,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,C_With_Reranking,3,week,0.05308170636885186,reranking_score,2.0,,0.05493782544530795,False,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,C_With_Reranking,4,to,0.03220321084366019,reranking_score,2.0,,0.05493782544530795,False,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,C_With_Reranking,5,",",0.023870372871640073,reranking_score,2.0,,0.05493782544530795,False,True

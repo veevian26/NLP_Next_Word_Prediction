@@ -1,0 +1,1741 @@
+[
+  {
+    "timestamp": "2026-12-03T20:37:24",
+    "input": "i want to become rich",
+    "normalized_tokens": [
+      "i",
+      "want",
+      "to",
+      "become",
+      "rich"
+    ],
+    "token_ids": [
+      13,
+      113,
+      9,
+      468,
+      2470
+    ],
+    "encoded_tokens": [
+      "i",
+      "want",
+      "to",
+      "become",
+      "rich"
+    ],
+    "unknown_words": [],
+    "context_ids": [
+      468,
+      2470
+    ],
+    "context_tokens": [
+      "become",
+      "rich"
+    ],
+    "context_seen_in_training": false,
+    "context_training_count": 0,
+    "generalization_category": null,
+    "expected_target": null,
+    "models": {
+      "A_Unigram": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": "<EOS>",
+            "token_id": 3,
+            "score": 0.057966052408177815,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "the",
+            "token_id": 6,
+            "score": 0.04185994156023845,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": ".",
+            "token_id": 7,
+            "score": 0.039875991388812024,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "<UNK>",
+            "token_id": 1,
+            "score": 0.03482934745393061,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": ",",
+            "token_id": 8,
+            "score": 0.032503013446773386,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": null
+      },
+      "A1_Bigram": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": ",",
+            "token_id": 8,
+            "score": 0.02148813341885824,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "in",
+            "token_id": 14,
+            "score": 0.02148813341885824,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": "<UNK>",
+            "token_id": 1,
+            "score": 0.010797519777635236,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "and",
+            "token_id": 10,
+            "score": 0.010797519777635236,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": "made",
+            "token_id": 162,
+            "score": 0.010797519777635236,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": null
+      },
+      "A2_Trigram": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": "<UNK>",
+            "token_id": 1,
+            "score": 0.00011690437222352116,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "<EOS>",
+            "token_id": 3,
+            "score": 0.00011690437222352116,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": "<NUM>",
+            "token_id": 4,
+            "score": 0.00011690437222352116,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "<URL>",
+            "token_id": 5,
+            "score": 0.00011690437222352116,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": "the",
+            "token_id": 6,
+            "score": 0.00011690437222352116,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": null
+      },
+      "A3_Interpolation": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": ",",
+            "token_id": 8,
+            "score": 0.022655474522569313,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "<EOS>",
+            "token_id": 3,
+            "score": 0.017465649841523035,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": "in",
+            "token_id": 14,
+            "score": 0.017217199761886234,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "<UNK>",
+            "token_id": 1,
+            "score": 0.01693900653998268,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": "and",
+            "token_id": 10,
+            "score": 0.013424178505781816,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": null
+      },
+      "B_Random": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": ".",
+            "token_id": 7,
+            "score": 0.24479547142982483,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": ",",
+            "token_id": 8,
+            "score": 0.12957561016082764,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": "to",
+            "token_id": 9,
+            "score": 0.04020455479621887,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "of",
+            "token_id": 12,
+            "score": 0.03900798782706261,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": "and",
+            "token_id": 10,
+            "score": 0.03821791708469391,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": null
+      },
+      "C_Word2Vec": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": ",",
+            "token_id": 8,
+            "score": 0.16503047943115234,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "in",
+            "token_id": 14,
+            "score": 0.14783906936645508,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": ".",
+            "token_id": 7,
+            "score": 0.13546127080917358,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "and",
+            "token_id": 10,
+            "score": 0.10490741580724716,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": "to",
+            "token_id": 9,
+            "score": 0.0416748970746994,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": null
+      },
+      "C_With_Reranking": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": ",",
+            "token_id": 8,
+            "score": 0.05113047550428592,
+            "score_type": "reranking_score"
+          },
+          {
+            "rank": 2,
+            "token": "in",
+            "token_id": 14,
+            "score": 0.043341573682800005,
+            "score_type": "reranking_score"
+          },
+          {
+            "rank": 3,
+            "token": ".",
+            "token_id": 7,
+            "score": 0.03672315939040536,
+            "score_type": "reranking_score"
+          },
+          {
+            "rank": 4,
+            "token": "and",
+            "token_id": 10,
+            "score": 0.03172082596607489,
+            "score_type": "reranking_score"
+          },
+          {
+            "rank": 5,
+            "token": "<UNK>",
+            "token_id": 1,
+            "score": 0.020603721424183943,
+            "score_type": "reranking_score"
+          }
+        ],
+        "expected_target_result": null
+      }
+    },
+    "example_number": 1
+  },
+  {
+    "timestamp": "2026-12-03T20:39:01",
+    "input": "vanishing gradient occurs in a deep neural network",
+    "normalized_tokens": [
+      "vanishing",
+      "gradient",
+      "occurs",
+      "in",
+      "a",
+      "deep",
+      "neural",
+      "network"
+    ],
+    "token_ids": [
+      1,
+      1,
+      1,
+      14,
+      11,
+      1236,
+      1,
+      1370
+    ],
+    "encoded_tokens": [
+      "<UNK>",
+      "<UNK>",
+      "<UNK>",
+      "in",
+      "a",
+      "deep",
+      "<UNK>",
+      "network"
+    ],
+    "unknown_words": [
+      "vanishing",
+      "gradient",
+      "occurs",
+      "neural"
+    ],
+    "context_ids": [
+      1,
+      1370
+    ],
+    "context_tokens": [
+      "<UNK>",
+      "network"
+    ],
+    "context_seen_in_training": false,
+    "context_training_count": 0,
+    "generalization_category": null,
+    "expected_target": null,
+    "models": {
+      "A_Unigram": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": "<EOS>",
+            "token_id": 3,
+            "score": 0.057966052408177815,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "the",
+            "token_id": 6,
+            "score": 0.04185994156023845,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": ".",
+            "token_id": 7,
+            "score": 0.039875991388812024,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "<UNK>",
+            "token_id": 1,
+            "score": 0.03482934745393061,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": ",",
+            "token_id": 8,
+            "score": 0.032503013446773386,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": null
+      },
+      "A1_Bigram": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": ".",
+            "token_id": 7,
+            "score": 0.02993833300179033,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "of",
+            "token_id": 12,
+            "score": 0.019992042967972943,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": "marketing",
+            "token_id": 2177,
+            "score": 0.019992042967972943,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "<NUM>",
+            "token_id": 4,
+            "score": 0.01004575293415556,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": "and",
+            "token_id": 10,
+            "score": 0.01004575293415556,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": null
+      },
+      "A2_Trigram": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": "<UNK>",
+            "token_id": 1,
+            "score": 0.00011690437222352116,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "<EOS>",
+            "token_id": 3,
+            "score": 0.00011690437222352116,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": "<NUM>",
+            "token_id": 4,
+            "score": 0.00011690437222352116,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "<URL>",
+            "token_id": 5,
+            "score": 0.00011690437222352116,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": "the",
+            "token_id": 6,
+            "score": 0.00011690437222352116,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": null
+      },
+      "A3_Interpolation": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": ".",
+            "token_id": 7,
+            "score": 0.02993748765494016,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "<EOS>",
+            "token_id": 3,
+            "score": 0.0174611838998786,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": "of",
+            "token_id": 12,
+            "score": 0.017031516262093902,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "and",
+            "token_id": 10,
+            "score": 0.01297311839969401,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": "the",
+            "token_id": 6,
+            "score": 0.01262935064549679,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": null
+      },
+      "B_Random": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": ".",
+            "token_id": 7,
+            "score": 0.11613272875547409,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": ",",
+            "token_id": 8,
+            "score": 0.09282372891902924,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": "<EOS>",
+            "token_id": 3,
+            "score": 0.054108601063489914,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "and",
+            "token_id": 10,
+            "score": 0.052865058183670044,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": "in",
+            "token_id": 14,
+            "score": 0.050171561539173126,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": null
+      },
+      "C_Word2Vec": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": ".",
+            "token_id": 7,
+            "score": 0.09270147979259491,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": ",",
+            "token_id": 8,
+            "score": 0.07431556284427643,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": "of",
+            "token_id": 12,
+            "score": 0.04611971229314804,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "and",
+            "token_id": 10,
+            "score": 0.043284617364406586,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": "in",
+            "token_id": 14,
+            "score": 0.04112657904624939,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": null
+      },
+      "C_With_Reranking": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": ".",
+            "token_id": 7,
+            "score": 0.042490286082471115,
+            "score_type": "reranking_score"
+          },
+          {
+            "rank": 2,
+            "token": "of",
+            "token_id": 12,
+            "score": 0.02284915546830473,
+            "score_type": "reranking_score"
+          },
+          {
+            "rank": 3,
+            "token": ",",
+            "token_id": 8,
+            "score": 0.022720930338021104,
+            "score_type": "reranking_score"
+          },
+          {
+            "rank": 4,
+            "token": "and",
+            "token_id": 10,
+            "score": 0.019035418192636527,
+            "score_type": "reranking_score"
+          },
+          {
+            "rank": 5,
+            "token": "<EOS>",
+            "token_id": 3,
+            "score": 0.018930949233364375,
+            "score_type": "reranking_score"
+          }
+        ],
+        "expected_target_result": null
+      }
+    },
+    "example_number": 2
+  },
+  {
+    "timestamp": "2026-12-03T20:42:02",
+    "input": "she has a sophisticated fashion taste",
+    "normalized_tokens": [
+      "she",
+      "has",
+      "a",
+      "sophisticated",
+      "fashion",
+      "taste"
+    ],
+    "token_ids": [
+      94,
+      57,
+      11,
+      1,
+      4085,
+      1567
+    ],
+    "encoded_tokens": [
+      "she",
+      "has",
+      "a",
+      "<UNK>",
+      "fashion",
+      "taste"
+    ],
+    "unknown_words": [
+      "sophisticated"
+    ],
+    "context_ids": [
+      4085,
+      1567
+    ],
+    "context_tokens": [
+      "fashion",
+      "taste"
+    ],
+    "context_seen_in_training": false,
+    "context_training_count": 0,
+    "generalization_category": null,
+    "expected_target": null,
+    "models": {
+      "A_Unigram": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": "<EOS>",
+            "token_id": 3,
+            "score": 0.057966052408177815,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "the",
+            "token_id": 6,
+            "score": 0.04185994156023845,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": ".",
+            "token_id": 7,
+            "score": 0.039875991388812024,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "<UNK>",
+            "token_id": 1,
+            "score": 0.03482934745393061,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": ",",
+            "token_id": 8,
+            "score": 0.032503013446773386,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": null
+      },
+      "A1_Bigram": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": ".",
+            "token_id": 7,
+            "score": 0.020397807996752584,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "the",
+            "token_id": 6,
+            "score": 0.010249644814288613,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": "of",
+            "token_id": 12,
+            "score": 0.010249644814288613,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "is",
+            "token_id": 15,
+            "score": 0.010249644814288613,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": "that",
+            "token_id": 17,
+            "score": 0.010249644814288613,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": null
+      },
+      "A2_Trigram": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": "<UNK>",
+            "token_id": 1,
+            "score": 0.00011690437222352116,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "<EOS>",
+            "token_id": 3,
+            "score": 0.00011690437222352116,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": "<NUM>",
+            "token_id": 4,
+            "score": 0.00011690437222352116,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "<URL>",
+            "token_id": 5,
+            "score": 0.00011690437222352116,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": "the",
+            "token_id": 6,
+            "score": 0.00011690437222352116,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": null
+      },
+      "A3_Interpolation": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": ".",
+            "token_id": 7,
+            "score": 0.02421317265191751,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "the",
+            "token_id": 6,
+            "score": 0.018719459793867056,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": "<EOS>",
+            "token_id": 3,
+            "score": 0.01746239513877048,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "of",
+            "token_id": 12,
+            "score": 0.011186077369883302,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": "<UNK>",
+            "token_id": 1,
+            "score": 0.01052138365249632,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": null
+      },
+      "B_Random": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": ",",
+            "token_id": 8,
+            "score": 0.039049550890922546,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "and",
+            "token_id": 10,
+            "score": 0.038652900606393814,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": ".",
+            "token_id": 7,
+            "score": 0.03203040361404419,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "in",
+            "token_id": 14,
+            "score": 0.0314614400267601,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": "than",
+            "token_id": 120,
+            "score": 0.024483975023031235,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": null
+      },
+      "C_Word2Vec": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": ".",
+            "token_id": 7,
+            "score": 0.05316826328635216,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "and",
+            "token_id": 10,
+            "score": 0.04817337170243263,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": ",",
+            "token_id": 8,
+            "score": 0.043787334114313126,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "<UNK>",
+            "token_id": 1,
+            "score": 0.043331462889909744,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": "of",
+            "token_id": 12,
+            "score": 0.03147777542471886,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": null
+      },
+      "C_With_Reranking": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": ".",
+            "token_id": 7,
+            "score": 0.030004190778804445,
+            "score_type": "reranking_score"
+          },
+          {
+            "rank": 2,
+            "token": "<EOS>",
+            "token_id": 3,
+            "score": 0.018886096036219706,
+            "score_type": "reranking_score"
+          },
+          {
+            "rank": 3,
+            "token": "<UNK>",
+            "token_id": 1,
+            "score": 0.017083399499979005,
+            "score_type": "reranking_score"
+          },
+          {
+            "rank": 4,
+            "token": ",",
+            "token_id": 8,
+            "score": 0.01661625358314195,
+            "score_type": "reranking_score"
+          },
+          {
+            "rank": 5,
+            "token": "of",
+            "token_id": 12,
+            "score": 0.015244416980850413,
+            "score_type": "reranking_score"
+          }
+        ],
+        "expected_target_result": null
+      }
+    },
+    "example_number": 3
+  },
+  {
+    "timestamp": "2026-12-03T20:44:57",
+    "input": "I want to become",
+    "normalized_tokens": [
+      "i",
+      "want",
+      "to",
+      "become"
+    ],
+    "token_ids": [
+      13,
+      113,
+      9,
+      468
+    ],
+    "encoded_tokens": [
+      "i",
+      "want",
+      "to",
+      "become"
+    ],
+    "unknown_words": [],
+    "context_ids": [
+      9,
+      468
+    ],
+    "context_tokens": [
+      "to",
+      "become"
+    ],
+    "context_seen_in_training": true,
+    "context_training_count": 6,
+    "generalization_category": "Seen context, unseen trigram",
+    "expected_target": {
+      "original_target": "rich",
+      "normalized_target": "rich",
+      "encoded_target": "rich",
+      "target_id": 2470,
+      "target_class": 2468,
+      "is_unknown": false
+    },
+    "models": {
+      "A_Unigram": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": "<EOS>",
+            "token_id": 3,
+            "score": 0.057966052408177815,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "the",
+            "token_id": 6,
+            "score": 0.04185994156023845,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": ".",
+            "token_id": 7,
+            "score": 0.039875991388812024,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "<UNK>",
+            "token_id": 1,
+            "score": 0.03482934745393061,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": ",",
+            "token_id": 8,
+            "score": 0.032503013446773386,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": {
+          "target_rank": 2469,
+          "top1_correct": false,
+          "top5_correct": false,
+          "top10_correct": false,
+          "reciprocal_rank": 0.0004050222762251924,
+          "target_probability": 3.752151624447144e-05
+        }
+      },
+      "A1_Bigram": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": "a",
+            "token_id": 11,
+            "score": 0.10899330947564959,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "<UNK>",
+            "token_id": 1,
+            "score": 0.03897619418079974,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": "an",
+            "token_id": 58,
+            "score": 0.01563715574918313,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "the",
+            "token_id": 6,
+            "score": 0.007857476271977594,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": ".",
+            "token_id": 7,
+            "score": 0.007857476271977594,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": {
+          "target_rank": 2479,
+          "top1_correct": false,
+          "top5_correct": false,
+          "top10_correct": false,
+          "reciprocal_rank": 0.0004033884630899556,
+          "target_probability": 7.779679477205538e-05
+        }
+      },
+      "A2_Trigram": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": "a",
+            "token_id": 11,
+            "score": 0.13748797581420913,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "the",
+            "token_id": 6,
+            "score": 0.06877834272364984,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": "more",
+            "token_id": 85,
+            "score": 0.06877834272364984,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "apparent",
+            "token_id": 4754,
+            "score": 0.06877834272364984,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": "economically",
+            "token_id": 6752,
+            "score": 0.06877834272364984,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": {
+          "target_rank": 2471,
+          "top1_correct": false,
+          "top5_correct": false,
+          "top10_correct": false,
+          "reciprocal_rank": 0.0004046944556859571,
+          "target_probability": 6.87096330905593e-05
+        }
+      },
+      "A3_Interpolation": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": "a",
+            "token_id": 11,
+            "score": 0.08438325595349194,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "<UNK>",
+            "token_id": 1,
+            "score": 0.033841391707968085,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": "the",
+            "token_id": 6,
+            "score": 0.024150302503623076,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "<EOS>",
+            "token_id": 3,
+            "score": 0.017443364762625632,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": ".",
+            "token_id": 7,
+            "score": 0.01668415414313922,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": {
+          "target_rank": 2479,
+          "top1_correct": false,
+          "top5_correct": false,
+          "top10_correct": false,
+          "reciprocal_rank": 0.0004033884630899556,
+          "target_probability": 6.480549504563059e-05
+        }
+      },
+      "B_Random": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": "a",
+            "token_id": 11,
+            "score": 0.09952107816934586,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "the",
+            "token_id": 6,
+            "score": 0.09667164087295532,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": "my",
+            "token_id": 32,
+            "score": 0.026117676869034767,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "his",
+            "token_id": 72,
+            "score": 0.02171836793422699,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": "<UNK>",
+            "token_id": 1,
+            "score": 0.020315594971179962,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": {
+          "target_rank": 2341,
+          "top1_correct": false,
+          "top5_correct": false,
+          "top10_correct": false,
+          "reciprocal_rank": 0.00042716787697565144,
+          "target_probability": 5.138440974405967e-05
+        }
+      },
+      "C_Word2Vec": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": "a",
+            "token_id": 11,
+            "score": 0.19988492131233215,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "the",
+            "token_id": 6,
+            "score": 0.09403492510318756,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": "<UNK>",
+            "token_id": 1,
+            "score": 0.03732380270957947,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "an",
+            "token_id": 58,
+            "score": 0.023285167291760445,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": "its",
+            "token_id": 149,
+            "score": 0.01699095405638218,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": {
+          "target_rank": 416,
+          "top1_correct": false,
+          "top5_correct": false,
+          "top10_correct": false,
+          "reciprocal_rank": 0.002403846153846154,
+          "target_probability": 0.00023581246205139905
+        }
+      },
+      "C_With_Reranking": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": "a",
+            "token_id": 11,
+            "score": 0.10748358902525999,
+            "score_type": "reranking_score"
+          },
+          {
+            "rank": 2,
+            "token": "the",
+            "token_id": 6,
+            "score": 0.03812722702353598,
+            "score_type": "reranking_score"
+          },
+          {
+            "rank": 3,
+            "token": "<UNK>",
+            "token_id": 1,
+            "score": 0.03453787390829036,
+            "score_type": "reranking_score"
+          },
+          {
+            "rank": 4,
+            "token": "an",
+            "token_id": 58,
+            "score": 0.012719931277400967,
+            "score_type": "reranking_score"
+          },
+          {
+            "rank": 5,
+            "token": "and",
+            "token_id": 10,
+            "score": 0.008324655405247836,
+            "score_type": "reranking_score"
+          }
+        ],
+        "expected_target_result": {
+          "target_rank": 416,
+          "top1_correct": false,
+          "top5_correct": false,
+          "top10_correct": false,
+          "reciprocal_rank": 0.002403846153846154,
+          "target_reranking_score": null
+        }
+      }
+    },
+    "example_number": 4
+  },
+  {
+    "timestamp": "2026-12-03T20:48:08",
+    "input": "i want to travel to thailand next",
+    "normalized_tokens": [
+      "i",
+      "want",
+      "to",
+      "travel",
+      "to",
+      "thailand",
+      "next"
+    ],
+    "token_ids": [
+      13,
+      113,
+      9,
+      962,
+      9,
+      3217,
+      191
+    ],
+    "encoded_tokens": [
+      "i",
+      "want",
+      "to",
+      "travel",
+      "to",
+      "thailand",
+      "next"
+    ],
+    "unknown_words": [],
+    "context_ids": [
+      3217,
+      191
+    ],
+    "context_tokens": [
+      "thailand",
+      "next"
+    ],
+    "context_seen_in_training": false,
+    "context_training_count": 0,
+    "generalization_category": "Unseen context",
+    "expected_target": {
+      "original_target": "year",
+      "normalized_target": "year",
+      "encoded_target": "year",
+      "target_id": 132,
+      "target_class": 130,
+      "is_unknown": false
+    },
+    "models": {
+      "A_Unigram": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": "<EOS>",
+            "token_id": 3,
+            "score": 0.057966052408177815,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "the",
+            "token_id": 6,
+            "score": 0.04185994156023845,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": ".",
+            "token_id": 7,
+            "score": 0.039875991388812024,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "<UNK>",
+            "token_id": 1,
+            "score": 0.03482934745393061,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": ",",
+            "token_id": 8,
+            "score": 0.032503013446773386,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": {
+          "target_rank": 130,
+          "top1_correct": false,
+          "top5_correct": false,
+          "top10_correct": false,
+          "reciprocal_rank": 0.007692307692307693,
+          "target_probability": 0.0008536144945617253
+        }
+      },
+      "A1_Bigram": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": "day",
+            "token_id": 141,
+            "score": 0.08272191794977782,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "year",
+            "token_id": 132,
+            "score": 0.06722124625400433,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": "week",
+            "token_id": 218,
+            "score": 0.056887465123488676,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "to",
+            "token_id": 9,
+            "score": 0.04655368399297302,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": "time",
+            "token_id": 66,
+            "score": 0.03105301229719954,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": {
+          "target_rank": 2,
+          "top1_correct": false,
+          "top5_correct": true,
+          "top10_correct": true,
+          "reciprocal_rank": 0.5,
+          "target_probability": 0.06722124625400433
+        }
+      },
+      "A2_Trigram": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": "<UNK>",
+            "token_id": 1,
+            "score": 0.00011690437222352116,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "<EOS>",
+            "token_id": 3,
+            "score": 0.00011690437222352116,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": "<NUM>",
+            "token_id": 4,
+            "score": 0.00011690437222352116,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "<URL>",
+            "token_id": 5,
+            "score": 0.00011690437222352116,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": "the",
+            "token_id": 6,
+            "score": 0.00011690437222352116,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": {
+          "target_rank": 131,
+          "top1_correct": false,
+          "top5_correct": false,
+          "top10_correct": false,
+          "reciprocal_rank": 0.007633587786259542,
+          "target_probability": 0.00011690437222352116
+        }
+      },
+      "A3_Interpolation": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": "day",
+            "token_id": 141,
+            "score": 0.049888262043725054,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "year",
+            "token_id": 132,
+            "score": 0.04060052253799346,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": "to",
+            "token_id": 9,
+            "score": 0.03504109563064793,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "week",
+            "token_id": 218,
+            "score": 0.03427080462864065,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": "time",
+            "token_id": 66,
+            "score": 0.019202099388631644,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": {
+          "target_rank": 2,
+          "top1_correct": false,
+          "top5_correct": true,
+          "top10_correct": true,
+          "reciprocal_rank": 0.5,
+          "target_probability": 0.04060052253799346
+        }
+      },
+      "B_Random": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": "year",
+            "token_id": 132,
+            "score": 0.15959742665290833,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "week",
+            "token_id": 218,
+            "score": 0.1486501842737198,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": "<NUM>",
+            "token_id": 4,
+            "score": 0.07417702674865723,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": "day",
+            "token_id": 141,
+            "score": 0.06668223440647125,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": ",",
+            "token_id": 8,
+            "score": 0.027602998539805412,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": {
+          "target_rank": 1,
+          "top1_correct": true,
+          "top5_correct": true,
+          "top10_correct": true,
+          "reciprocal_rank": 1.0,
+          "target_probability": 0.15959742665290833
+        }
+      },
+      "C_Word2Vec": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": "day",
+            "token_id": 141,
+            "score": 0.16287194192409515,
+            "score_type": "probability"
+          },
+          {
+            "rank": 2,
+            "token": "week",
+            "token_id": 218,
+            "score": 0.12832531332969666,
+            "score_type": "probability"
+          },
+          {
+            "rank": 3,
+            "token": "year",
+            "token_id": 132,
+            "score": 0.11228703707456589,
+            "score_type": "probability"
+          },
+          {
+            "rank": 4,
+            "token": ".",
+            "token_id": 7,
+            "score": 0.047681521624326706,
+            "score_type": "probability"
+          },
+          {
+            "rank": 5,
+            "token": ",",
+            "token_id": 8,
+            "score": 0.04297586902976036,
+            "score_type": "probability"
+          }
+        ],
+        "expected_target_result": {
+          "target_rank": 3,
+          "top1_correct": false,
+          "top5_correct": true,
+          "top10_correct": true,
+          "reciprocal_rank": 0.3333333333333333,
+          "target_probability": 0.11228703707456589
+        }
+      },
+      "C_With_Reranking": {
+        "predictions": [
+          {
+            "rank": 1,
+            "token": "day",
+            "token_id": 141,
+            "score": 0.07248499801979907,
+            "score_type": "reranking_score"
+          },
+          {
+            "rank": 2,
+            "token": "year",
+            "token_id": 132,
+            "score": 0.05493782544530795,
+            "score_type": "reranking_score"
+          },
+          {
+            "rank": 3,
+            "token": "week",
+            "token_id": 218,
+            "score": 0.05308170636885186,
+            "score_type": "reranking_score"
+          },
+          {
+            "rank": 4,
+            "token": "to",
+            "token_id": 9,
+            "score": 0.03220321084366019,
+            "score_type": "reranking_score"
+          },
+          {
+            "rank": 5,
+            "token": ",",
+            "token_id": 8,
+            "score": 0.023870372871640073,
+            "score_type": "reranking_score"
+          }
+        ],
+        "expected_target_result": {
+          "target_rank": 2,
+          "top1_correct": false,
+          "top5_correct": true,
+          "top10_correct": true,
+          "reciprocal_rank": 0.5,
+          "target_reranking_score": 0.05493782544530795
+        }
+      }
+    },
+    "example_number": 5
+  }
+]

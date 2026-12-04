@@ -1,0 +1,7 @@
+matching,split,Different documents only,Mixed,Same document only
+exact,test,15,7,34
+exact,train,53,39,334
+exact,validation,18,3,24
+lowercase,test,16,7,35
+lowercase,train,53,40,335
+lowercase,validation,19,3,23

@@ -1,0 +1,43 @@
+{
+  "experiment": "Model C reranking ablation",
+  "evaluation_split": "validation",
+  "neural_model": "model_c_word2vec.pt",
+  "statistical_model": "interpolated_ngram.pkl",
+  "candidate_k": 10,
+  "lambda_grid": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "best_neural_weight": 0.2,
+  "best_ngram_weight": 0.8,
+  "selection_metric": "MRR",
+  "selection_tie_break": "higher neural weight",
+  "fusion_method": "linear probability combination",
+  "reranking_tie_break": "ascending class ID; preserve neural order at lambda=1",
+  "ranking_outside_top10": "unchanged",
+  "validation_events": 27109,
+  "baseline_metrics": {
+    "Top-1 accuracy": 0.20067136375373493,
+    "Top-5 accuracy": 0.39322734147331145,
+    "Recall@10": 0.4901693164631672,
+    "MRR": 0.29391326546290847
+  },
+  "reranked_metrics": {
+    "Top-1 accuracy": 0.20376996569404995,
+    "Top-5 accuracy": 0.4108229739201003,
+    "Recall@10": 0.4901693164631672,
+    "MRR": 0.30095154771790844
+  },
+  "model_retrained": false,
+  "test_set_accessed": false,
+  "reranked_perplexity": null
+}

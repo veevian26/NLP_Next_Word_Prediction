@@ -1,0 +1,7 @@
+matching,comparison,Different document IDs
+exact,train-test,47
+exact,train-validation,36
+exact,validation-test,27
+lowercase,train-test,53
+lowercase,train-validation,39
+lowercase,validation-test,29

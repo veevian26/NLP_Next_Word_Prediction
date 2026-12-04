@@ -1,0 +1,30 @@
+{
+  "evaluation_split": "test",
+  "vocabulary_size": 8556,
+  "prediction_vocabulary_size": 8554,
+  "minimum_frequency": 2,
+  "context_size": 2,
+  "unigram_alpha": 0.0,
+  "bigram_alpha": 0.01,
+  "trigram_alpha": 0.001,
+  "interpolation_weights": {
+    "unigram": 0.3,
+    "bigram": 0.6,
+    "trigram": 0.1
+  },
+  "model_b_checkpoint": "model_b_random.pt",
+  "model_c_checkpoint": "model_c_word2vec.pt",
+  "model_b_best_epoch": 4,
+  "model_c_best_epoch": 4,
+  "embedding_dim": 64,
+  "hidden_dim": 128,
+  "activation": "Tanh",
+  "reranking_candidate_k": 10,
+  "reranking_neural_weight": 0.2,
+  "reranking_ngram_weight": 0.8,
+  "hyperparameter_selection_split": "validation",
+  "retraining": false,
+  "test_optimization": false,
+  "rank_tie_breaking": "ascending class ID",
+  "device": "cpu"
+}

@@ -1,0 +1,7 @@
+,train,validation
+Sentences,12359.0,1998.0
+Original tokens,200852.0,25111.0
+Unknown tokens,7426.0,2204.0
+UNK ratio (%),3.6972,8.777
+Known token coverage (%),96.3028,91.223
+Prediction targets,213211.0,27109.0

@@ -1,0 +1,103 @@
+
+# ==========================================
+# Python virtual environments
+# ==========================================
+
+venv/
+.venv/
+env/
+
+# ==========================================
+# Python cache and temporary files
+# ==========================================
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ==========================================
+# IDE and operating system files
+# ==========================================
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# Raw dataset
+# ==========================================
+
+data/raw/
+
+# ==========================================
+# Preprocessed dataset
+# Keep vocabulary and neural configuration
+# ==========================================
+
+data/preprocessed/*
+
+!data/preprocessed/vocab.json
+!data/preprocessed/neural_data_config.json
+
+# ==========================================
+# Trained models
+# Reproduce using training scripts
+# ==========================================
+
+models/
+
+# ==========================================
+# Detailed dataset inspection logs
+# ==========================================
+
+results/01_cross_split_duplicates.json
+results/02_cross_split_duplicate_details.csv
+results/02_duplicate_document_origins.csv
+results/02_duplicates_for_manual_review.csv
+results/02_within_split_duplicates.csv
+results/03_removed_sentences.csv
+
+# ==========================================
+# Detailed event-level prediction logs
+# ==========================================
+
+results/14_validation_event_predictions.csv
+results/15_reranking_event_results.csv
+results/16_test_event_predictions.csv
+
+# ==========================================
+# Raw sentence examples pending privacy review
+# ==========================================
+
+results/05_encoding_examples.json
+results/17_error_analysis_report.txt
+results/17_error_examples.csv
+
+# ==========================================
+# Environment variables and credentials
+# ==========================================
+
+.env
+.env.*
+*.pem
+*.key
+
+# ==========================================
+# Temporary files
+# ==========================================
+
+*.tmp
+*.log
+~$*
+
+results/02_data_quality.json
+
+# Vocabulary artifacts containing potentially sensitive tokens
+data/preprocessed/vocab.json
+results/05_vocabulary_frequencies.csv
+
+!data/preprocessed/vocab_public.json

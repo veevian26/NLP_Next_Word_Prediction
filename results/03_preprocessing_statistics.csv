@@ -1,0 +1,14 @@
+,train,validation,test
+Original sentences,12544.0,2001.0,2077.0
+Original tokens,204579.0,25149.0,25094.0
+Removed empty sentences,0.0,0.0,0.0
+Removed duplicate IDs,0.0,0.0,0.0
+Removed long within-document duplicates,185.0,3.0,11.0
+Removed cross-split duplicates,0.0,0.0,1.0
+Total removed sentences,185.0,3.0,12.0
+Normalized number occurrences,2506.0,239.0,316.0
+Normalized URL occurrences,132.0,39.0,39.0
+Final sentences,12359.0,1998.0,2065.0
+Final tokens,200852.0,25111.0,24892.0
+Final unique tokens,15978.0,4649.0,4736.0
+Average sentence length,16.25,12.57,12.05

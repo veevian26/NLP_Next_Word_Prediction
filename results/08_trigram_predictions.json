@@ -1,0 +1,434 @@
+[
+  {
+    "input": "i love",
+    "used_context": [
+      "i",
+      "love"
+    ],
+    "context_count": 25,
+    "alpha": 0.001,
+    "predictions": [
+      {
+        "token": "it",
+        "token_id": 18,
+        "probability": 0.08943792096322345
+      },
+      {
+        "token": "the",
+        "token_id": 6,
+        "probability": 0.05963521487751087
+      },
+      {
+        "token": "this",
+        "token_id": 26,
+        "probability": 0.05963521487751087
+      },
+      {
+        "token": "my",
+        "token_id": 32,
+        "probability": 0.05963521487751087
+      },
+      {
+        "token": "how",
+        "token_id": 98,
+        "probability": 0.05963521487751087
+      }
+    ]
+  },
+  {
+    "input": "i love",
+    "used_context": [
+      "i",
+      "love"
+    ],
+    "context_count": 25,
+    "alpha": 1.0,
+    "predictions": [
+      {
+        "token": "it",
+        "token_id": 18,
+        "probability": 0.0004662548082527101
+      },
+      {
+        "token": "the",
+        "token_id": 6,
+        "probability": 0.0003496911061895326
+      },
+      {
+        "token": "this",
+        "token_id": 26,
+        "probability": 0.0003496911061895326
+      },
+      {
+        "token": "my",
+        "token_id": 32,
+        "probability": 0.0003496911061895326
+      },
+      {
+        "token": "how",
+        "token_id": 98,
+        "probability": 0.0003496911061895326
+      }
+    ]
+  },
+  {
+    "input": "she went to",
+    "used_context": [
+      "went",
+      "to"
+    ],
+    "context_count": 21,
+    "alpha": 0.001,
+    "predictions": [
+      {
+        "token": "the",
+        "token_id": 6,
+        "probability": 0.23688840766055355
+      },
+      {
+        "token": "<UNK>",
+        "token_id": 1,
+        "probability": 0.16921567300534615
+      },
+      {
+        "token": "<NUM>",
+        "token_id": 4,
+        "probability": 0.03387020369493131
+      },
+      {
+        "token": "a",
+        "token_id": 11,
+        "probability": 0.03387020369493131
+      },
+      {
+        "token": "get",
+        "token_id": 68,
+        "probability": 0.03387020369493131
+      }
+    ]
+  },
+  {
+    "input": "she went to",
+    "used_context": [
+      "went",
+      "to"
+    ],
+    "context_count": 21,
+    "alpha": 1.0,
+    "predictions": [
+      {
+        "token": "the",
+        "token_id": 6,
+        "probability": 0.0009329446064139942
+      },
+      {
+        "token": "<UNK>",
+        "token_id": 1,
+        "probability": 0.0006997084548104956
+      },
+      {
+        "token": "<NUM>",
+        "token_id": 4,
+        "probability": 0.00023323615160349855
+      },
+      {
+        "token": "a",
+        "token_id": 11,
+        "probability": 0.00023323615160349855
+      },
+      {
+        "token": "get",
+        "token_id": 68,
+        "probability": 0.00023323615160349855
+      }
+    ]
+  },
+  {
+    "input": "the weather is",
+    "used_context": [
+      "weather",
+      "is"
+    ],
+    "context_count": 3,
+    "alpha": 0.001,
+    "predictions": [
+      {
+        "token": "so",
+        "token_id": 54,
+        "probability": 0.0866366626276614
+      },
+      {
+        "token": "how",
+        "token_id": 98,
+        "probability": 0.0866366626276614
+      },
+      {
+        "token": "really",
+        "token_id": 154,
+        "probability": 0.0866366626276614
+      },
+      {
+        "token": "<UNK>",
+        "token_id": 1,
+        "probability": 8.655011251514626e-05
+      },
+      {
+        "token": "<EOS>",
+        "token_id": 3,
+        "probability": 8.655011251514626e-05
+      }
+    ]
+  },
+  {
+    "input": "the weather is",
+    "used_context": [
+      "weather",
+      "is"
+    ],
+    "context_count": 3,
+    "alpha": 1.0,
+    "predictions": [
+      {
+        "token": "so",
+        "token_id": 54,
+        "probability": 0.0002337267734018932
+      },
+      {
+        "token": "how",
+        "token_id": 98,
+        "probability": 0.0002337267734018932
+      },
+      {
+        "token": "really",
+        "token_id": 154,
+        "probability": 0.0002337267734018932
+      },
+      {
+        "token": "<UNK>",
+        "token_id": 1,
+        "probability": 0.0001168633867009466
+      },
+      {
+        "token": "<EOS>",
+        "token_id": 3,
+        "probability": 0.0001168633867009466
+      }
+    ]
+  },
+  {
+    "input": "my name is",
+    "used_context": [
+      "name",
+      "is"
+    ],
+    "context_count": 7,
+    "alpha": 0.001,
+    "predictions": [
+      {
+        "token": "<UNK>",
+        "token_id": 1,
+        "probability": 0.19294072264369294
+      },
+      {
+        "token": "not",
+        "token_id": 30,
+        "probability": 0.06435643564356434
+      },
+      {
+        "token": "from",
+        "token_id": 46,
+        "probability": 0.06435643564356434
+      },
+      {
+        "token": "n't",
+        "token_id": 47,
+        "probability": 0.06435643564356434
+      },
+      {
+        "token": "wrong",
+        "token_id": 583,
+        "probability": 0.06435643564356434
+      }
+    ]
+  },
+  {
+    "input": "my name is",
+    "used_context": [
+      "name",
+      "is"
+    ],
+    "context_count": 7,
+    "alpha": 1.0,
+    "predictions": [
+      {
+        "token": "<UNK>",
+        "token_id": 1,
+        "probability": 0.0004672351360822334
+      },
+      {
+        "token": "not",
+        "token_id": 30,
+        "probability": 0.0002336175680411167
+      },
+      {
+        "token": "from",
+        "token_id": 46,
+        "probability": 0.0002336175680411167
+      },
+      {
+        "token": "n't",
+        "token_id": 47,
+        "probability": 0.0002336175680411167
+      },
+      {
+        "token": "wrong",
+        "token_id": 583,
+        "probability": 0.0002336175680411167
+      }
+    ]
+  },
+  {
+    "input": "the problem is",
+    "used_context": [
+      "problem",
+      "is"
+    ],
+    "context_count": 12,
+    "alpha": 0.001,
+    "predictions": [
+      {
+        "token": "that",
+        "token_id": 17,
+        "probability": 0.2433103045635886
+      },
+      {
+        "token": ",",
+        "token_id": 8,
+        "probability": 0.14600564367033178
+      },
+      {
+        "token": "with",
+        "token_id": 25,
+        "probability": 0.04870098277707501
+      },
+      {
+        "token": "not",
+        "token_id": 30,
+        "probability": 0.04870098277707501
+      },
+      {
+        "token": "people",
+        "token_id": 99,
+        "probability": 0.04870098277707501
+      }
+    ]
+  },
+  {
+    "input": "the problem is",
+    "used_context": [
+      "problem",
+      "is"
+    ],
+    "context_count": 12,
+    "alpha": 1.0,
+    "predictions": [
+      {
+        "token": "that",
+        "token_id": 17,
+        "probability": 0.0007004436142890498
+      },
+      {
+        "token": ",",
+        "token_id": 8,
+        "probability": 0.00046696240952603317
+      },
+      {
+        "token": "with",
+        "token_id": 25,
+        "probability": 0.00023348120476301658
+      },
+      {
+        "token": "not",
+        "token_id": 30,
+        "probability": 0.00023348120476301658
+      },
+      {
+        "token": "people",
+        "token_id": 99,
+        "probability": 0.00023348120476301658
+      }
+    ]
+  },
+  {
+    "input": "the food is",
+    "used_context": [
+      "food",
+      "is"
+    ],
+    "context_count": 17,
+    "alpha": 0.001,
+    "predictions": [
+      {
+        "token": "n't",
+        "token_id": 47,
+        "probability": 0.0783047663770838
+      },
+      {
+        "token": "<UNK>",
+        "token_id": 1,
+        "probability": 0.03917194959693198
+      },
+      {
+        "token": "not",
+        "token_id": 30,
+        "probability": 0.03917194959693198
+      },
+      {
+        "token": "also",
+        "token_id": 80,
+        "probability": 0.03917194959693198
+      },
+      {
+        "token": "very",
+        "token_id": 81,
+        "probability": 0.03917194959693198
+      }
+    ]
+  },
+  {
+    "input": "the food is",
+    "used_context": [
+      "food",
+      "is"
+    ],
+    "context_count": 17,
+    "alpha": 1.0,
+    "predictions": [
+      {
+        "token": "n't",
+        "token_id": 47,
+        "probability": 0.00035001750087504374
+      },
+      {
+        "token": "<UNK>",
+        "token_id": 1,
+        "probability": 0.0002333450005833625
+      },
+      {
+        "token": "not",
+        "token_id": 30,
+        "probability": 0.0002333450005833625
+      },
+      {
+        "token": "also",
+        "token_id": 80,
+        "probability": 0.0002333450005833625
+      },
+      {
+        "token": "very",
+        "token_id": 81,
+        "probability": 0.0002333450005833625
+      }
+    ]
+  }
+]

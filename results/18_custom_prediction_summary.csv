@@ -1,0 +1,36 @@
+﻿Example,Input,Model context,Unknown words,Context seen,Generalization category,Expected target,Encoded target,Model,Top-1 prediction,Top-5 predictions,Expected target rank,Expected target probability,Expected target reranking score,Top-1 hit,Top-5 hit
+1,i want to become rich,become rich,,False,,,,A_Unigram,<EOS>,"<EOS>, the, ., <UNK>, ,",,,,,
+1,i want to become rich,become rich,,False,,,,A1_Bigram,",",",, in, <UNK>, and, made",,,,,
+1,i want to become rich,become rich,,False,,,,A2_Trigram,<UNK>,"<UNK>, <EOS>, <NUM>, <URL>, the",,,,,
+1,i want to become rich,become rich,,False,,,,A3_Interpolation,",",",, <EOS>, in, <UNK>, and",,,,,
+1,i want to become rich,become rich,,False,,,,B_Random,.,"., ,, to, of, and",,,,,
+1,i want to become rich,become rich,,False,,,,C_Word2Vec,",",",, in, ., and, to",,,,,
+1,i want to become rich,become rich,,False,,,,C_With_Reranking,",",",, in, ., and, <UNK>",,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A_Unigram,<EOS>,"<EOS>, the, ., <UNK>, ,",,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A1_Bigram,.,"., of, marketing, <NUM>, and",,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A2_Trigram,<UNK>,"<UNK>, <EOS>, <NUM>, <URL>, the",,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,A3_Interpolation,.,"., <EOS>, of, and, the",,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,B_Random,.,"., ,, <EOS>, and, in",,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,C_Word2Vec,.,"., ,, of, and, in",,,,,
+2,vanishing gradient occurs in a deep neural network,<UNK> network,"vanishing, gradient, occurs, neural",False,,,,C_With_Reranking,.,"., of, ,, and, <EOS>",,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A_Unigram,<EOS>,"<EOS>, the, ., <UNK>, ,",,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A1_Bigram,.,"., the, of, is, that",,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A2_Trigram,<UNK>,"<UNK>, <EOS>, <NUM>, <URL>, the",,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,A3_Interpolation,.,"., the, <EOS>, of, <UNK>",,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,B_Random,",",",, and, ., in, than",,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,C_Word2Vec,.,"., and, ,, <UNK>, of",,,,,
+3,she has a sophisticated fashion taste,fashion taste,sophisticated,False,,,,C_With_Reranking,.,"., <EOS>, <UNK>, ,, of",,,,,
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A_Unigram,<EOS>,"<EOS>, the, ., <UNK>, ,",2469.0,3.752151624447144e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A1_Bigram,a,"a, <UNK>, an, the, .",2479.0,7.779679477205538e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A2_Trigram,a,"a, the, more, apparent, economically",2471.0,6.87096330905593e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,A3_Interpolation,a,"a, <UNK>, the, <EOS>, .",2479.0,6.480549504563059e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,B_Random,a,"a, the, my, his, <UNK>",2341.0,5.138440974405967e-05,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,C_Word2Vec,a,"a, the, <UNK>, an, its",416.0,0.00023581246205139905,,False,False
+4,I want to become,to become,,True,"Seen context, unseen trigram",rich,rich,C_With_Reranking,a,"a, the, <UNK>, an, and",416.0,,,False,False
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A_Unigram,<EOS>,"<EOS>, the, ., <UNK>, ,",130.0,0.0008536144945617253,,False,False
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A1_Bigram,day,"day, year, week, to, time",2.0,0.06722124625400433,,False,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A2_Trigram,<UNK>,"<UNK>, <EOS>, <NUM>, <URL>, the",131.0,0.00011690437222352116,,False,False
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,A3_Interpolation,day,"day, year, to, week, time",2.0,0.04060052253799346,,False,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,B_Random,year,"year, week, <NUM>, day, ,",1.0,0.15959742665290833,,True,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,C_Word2Vec,day,"day, week, year, ., ,",3.0,0.11228703707456589,,False,True
+5,i want to travel to thailand next,thailand next,,False,Unseen context,year,year,C_With_Reranking,day,"day, year, week, to, ,",2.0,,0.05493782544530795,False,True

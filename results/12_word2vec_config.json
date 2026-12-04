@@ -1,0 +1,25 @@
+{
+  "algorithm": "Skip-gram",
+  "training_split": "train",
+  "embedding_dim": 64,
+  "window_size": 5,
+  "min_count": 1,
+  "negative_samples": 5,
+  "epochs": 20,
+  "workers": 1,
+  "seed": 42,
+  "training_sentences": 12359,
+  "training_tokens": 200852,
+  "word2vec_vocabulary_size": 8553,
+  "language_model_vocabulary_size": 8556,
+  "covered_tokens": 8553,
+  "missing_tokens": [
+    "<PAD>",
+    "<BOS>",
+    "<EOS>"
+  ],
+  "coverage_percent": 99.96493688639552,
+  "word2vec_mean_norm": 1.921975016593933,
+  "random_mean_norm": 7.980547904968262,
+  "training_time_seconds": 17.336572599597275
+}

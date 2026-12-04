@@ -1,0 +1,21 @@
+{
+  "evaluation_split": "validation",
+  "training_events": 213211,
+  "validation_events": 27109,
+  "unique_training_contexts": 85892,
+  "unique_training_trigrams": 157533,
+  "categories": {
+    "Seen trigram": 10070,
+    "Seen context, unseen trigram": 9799,
+    "Unseen context": 7240
+  },
+  "model_checkpoints": {
+    "Model B": "model_b_random.pt",
+    "Model C": "model_c_word2vec.pt"
+  },
+  "statistical_results": "09_generalization_analysis.csv",
+  "test_set_accessed": false,
+  "models_retrained": false,
+  "rank_tie_breaking": "ascending class ID",
+  "device": "cpu"
+}

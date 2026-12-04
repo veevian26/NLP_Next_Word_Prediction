@@ -1,0 +1,13 @@
+{
+  "Prediction vocabulary size": 8554,
+  "Conventional theoretical trigrams": 625904015464,
+  "Boundary-aware theoretical contexts": 73162363,
+  "Observed unique contexts": 85892,
+  "Boundary-aware theoretical trigrams": 625830853101,
+  "Observed unique trigrams": 157533,
+  "Unobserved theoretical trigrams": 625830695568,
+  "Trigram density (%)": 2.5171817467838464e-05,
+  "Trigram sparsity (%)": 99.99997482818253,
+  "Singleton trigrams": 139065,
+  "Singleton trigram ratio (%)": 88.27674201595856
+}

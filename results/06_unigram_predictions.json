@@ -1,0 +1,92 @@
+[
+  {
+    "context": "i love",
+    "predictions": [
+      {
+        "token": "<EOS>",
+        "token_id": 3,
+        "probability": 0.05573467409194417
+      },
+      {
+        "token": "the",
+        "token_id": 6,
+        "probability": 0.040249813992289135
+      },
+      {
+        "token": ".",
+        "token_id": 7,
+        "probability": 0.03834238946632697
+      },
+      {
+        "token": "<UNK>",
+        "token_id": 1,
+        "probability": 0.0334904065113972
+      },
+      {
+        "token": ",",
+        "token_id": 8,
+        "probability": 0.031253804703176784
+      }
+    ]
+  },
+  {
+    "context": "she went to",
+    "predictions": [
+      {
+        "token": "<EOS>",
+        "token_id": 3,
+        "probability": 0.05573467409194417
+      },
+      {
+        "token": "the",
+        "token_id": 6,
+        "probability": 0.040249813992289135
+      },
+      {
+        "token": ".",
+        "token_id": 7,
+        "probability": 0.03834238946632697
+      },
+      {
+        "token": "<UNK>",
+        "token_id": 1,
+        "probability": 0.0334904065113972
+      },
+      {
+        "token": ",",
+        "token_id": 8,
+        "probability": 0.031253804703176784
+      }
+    ]
+  },
+  {
+    "context": "the weather is",
+    "predictions": [
+      {
+        "token": "<EOS>",
+        "token_id": 3,
+        "probability": 0.05573467409194417
+      },
+      {
+        "token": "the",
+        "token_id": 6,
+        "probability": 0.040249813992289135
+      },
+      {
+        "token": ".",
+        "token_id": 7,
+        "probability": 0.03834238946632697
+      },
+      {
+        "token": "<UNK>",
+        "token_id": 1,
+        "probability": 0.0334904065113972
+      },
+      {
+        "token": ",",
+        "token_id": 8,
+        "probability": 0.031253804703176784
+      }
+    ]
+  }
+]

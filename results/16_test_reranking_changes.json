@@ -1,0 +1,8 @@
+{
+  "corrected_top1": 696,
+  "degraded_top1": 587,
+  "net_correct_predictions": 109,
+  "improved_rank": 3493,
+  "worsened_rank": 2546,
+  "unchanged_rank": 20918
+}

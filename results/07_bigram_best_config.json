@@ -1,0 +1,5 @@
+{
+  "model": "Bigram_AddK_0.01",
+  "alpha": 0.01,
+  "validation_perplexity": 307.3718490149425
+}

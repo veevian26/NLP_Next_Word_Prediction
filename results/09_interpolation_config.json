@@ -1,0 +1,12 @@
+{
+  "model": "Interpolated_Ngram",
+  "alpha_unigram": 0.0,
+  "alpha_bigram": 0.01,
+  "alpha_trigram": 0.001,
+  "lambda_unigram": 0.3,
+  "lambda_bigram": 0.6,
+  "lambda_trigram": 0.1,
+  "prediction_vocabulary_size": 8554,
+  "grid_step": 0.1,
+  "validation_perplexity": 195.91251497356538
+}

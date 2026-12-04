@@ -1,0 +1,19 @@
+{
+  "sentences": 2065,
+  "lexical_tokens": 24892,
+  "unknown_tokens": 2251,
+  "unknown_token_ratio_percent": 9.043066045315765,
+  "prediction_targets": 26957,
+  "categories": {
+    "Seen trigram": 10256,
+    "Seen context, unseen trigram": 9693,
+    "Unseen context": 7008
+  },
+  "genres": {
+    "Weblogs": 4709,
+    "Emails": 6562,
+    "Newsgroups": 4040,
+    "Yahoo Answers": 5730,
+    "Reviews": 5916
+  }
+}

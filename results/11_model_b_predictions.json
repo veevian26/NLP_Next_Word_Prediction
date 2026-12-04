@@ -1,0 +1,152 @@
+[
+  {
+    "input": "i love",
+    "predictions": [
+      {
+        "token": "to",
+        "probability": 0.053710173815488815
+      },
+      {
+        "token": "the",
+        "probability": 0.05091432109475136
+      },
+      {
+        "token": "it",
+        "probability": 0.048689067363739014
+      },
+      {
+        "token": "a",
+        "probability": 0.03297143802046776
+      },
+      {
+        "token": "that",
+        "probability": 0.01965349353849888
+      }
+    ]
+  },
+  {
+    "input": "she went to",
+    "predictions": [
+      {
+        "token": "the",
+        "probability": 0.1808566004037857
+      },
+      {
+        "token": "<UNK>",
+        "probability": 0.05423382669687271
+      },
+      {
+        "token": "be",
+        "probability": 0.05384383723139763
+      },
+      {
+        "token": "a",
+        "probability": 0.040122415870428085
+      },
+      {
+        "token": "get",
+        "probability": 0.0353701077401638
+      }
+    ]
+  },
+  {
+    "input": "the weather is",
+    "predictions": [
+      {
+        "token": "a",
+        "probability": 0.05913728103041649
+      },
+      {
+        "token": "the",
+        "probability": 0.05409940332174301
+      },
+      {
+        "token": "<UNK>",
+        "probability": 0.04984286427497864
+      },
+      {
+        "token": "not",
+        "probability": 0.0447683185338974
+      },
+      {
+        "token": "that",
+        "probability": 0.03417418897151947
+      }
+    ]
+  },
+  {
+    "input": "my name is",
+    "predictions": [
+      {
+        "token": "the",
+        "probability": 0.10750577598810196
+      },
+      {
+        "token": "a",
+        "probability": 0.0956384539604187
+      },
+      {
+        "token": "<UNK>",
+        "probability": 0.06613083928823471
+      },
+      {
+        "token": "not",
+        "probability": 0.03990914300084114
+      },
+      {
+        "token": "that",
+        "probability": 0.024939633905887604
+      }
+    ]
+  },
+  {
+    "input": "the problem is",
+    "predictions": [
+      {
+        "token": "the",
+        "probability": 0.1159825399518013
+      },
+      {
+        "token": "a",
+        "probability": 0.10944043844938278
+      },
+      {
+        "token": "not",
+        "probability": 0.06132115051150322
+      },
+      {
+        "token": "<UNK>",
+        "probability": 0.05295179784297943
+      },
+      {
+        "token": "that",
+        "probability": 0.024593647569417953
+      }
+    ]
+  },
+  {
+    "input": "the food is",
+    "predictions": [
+      {
+        "token": "a",
+        "probability": 0.07289273291826248
+      },
+      {
+        "token": "<UNK>",
+        "probability": 0.0453827902674675
+      },
+      {
+        "token": "the",
+        "probability": 0.04527495428919792
+      },
+      {
+        "token": "not",
+        "probability": 0.03718671202659607
+      },
+      {
+        "token": "n't",
+        "probability": 0.02580351009964943
+      }
+    ]
+  }
+]

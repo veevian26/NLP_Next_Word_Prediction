@@ -1,0 +1,25 @@
+{
+  "evaluation_split": "test",
+  "analyzed_model": "C_Word2Vec",
+  "total_events": 26957,
+  "correct_predictions": 5446,
+  "incorrect_predictions": 21511,
+  "error_rate_percent": 79.79745520643988,
+  "rare_word_max_frequency": 5,
+  "selected_examples": 10,
+  "selected_category_counts": {
+    "Rare target word": 2,
+    "Unseen context": 2,
+    "Seen context, unseen trigram": 2,
+    "Potential ambiguity / near-miss": 2,
+    "Corrected by reranking": 1,
+    "Degraded by reranking": 1
+  },
+  "selection_method": "Deterministic category-based case selection",
+  "distinct_sentences_required": true,
+  "special_tokens_excluded_from_examples": true,
+  "manual_interpretation_required": true,
+  "additional_training": false,
+  "additional_test_inference": false,
+  "hyperparameters_changed": false
+}

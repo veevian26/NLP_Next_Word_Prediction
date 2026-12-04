@@ -1,0 +1,7 @@
+matching,comparison,1-2,3-4,5-9,10-19,20+
+exact,train-test,34,10,3,0,0
+exact,train-validation,27,4,5,0,0
+exact,validation-test,17,9,0,0,1
+lowercase,train-test,40,10,3,0,0
+lowercase,train-validation,29,5,5,0,0
+lowercase,validation-test,18,10,0,0,1

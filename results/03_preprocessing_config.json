@@ -1,0 +1,44 @@
+{
+    "dataset": "UD English EWT",
+    "split_policy": "Official train/dev/test",
+    "lowercase": true,
+    "unicode_normalization": "NFC",
+    "normalize_numbers": true,
+    "normalize_urls": true,
+    "retain_punctuation": true,
+    "remove_stopwords": false,
+    "stemming": false,
+    "lemmatization": false,
+    "deduplication": "Document-aware selective",
+    "minimum_within_document_duplicate_length": 10,
+    "deduplication_before_number_url_normalization": true,
+    "manual_exclusions": {
+        "test": [
+            [
+                "\"",
+                "...",
+                "there",
+                "is",
+                "no",
+                "companion",
+                "quite",
+                "so",
+                "devoted",
+                ",",
+                "so",
+                "communicative",
+                ",",
+                "so",
+                "loving",
+                "and",
+                "so",
+                "mesmerizing",
+                "as",
+                "a",
+                "rat",
+                ".",
+                "\""
+            ]
+        ]
+    }
+}

@@ -1,0 +1,24 @@
+{
+  "train": {
+    "input_shape": [
+      213211,
+      2
+    ],
+    "target_shape": [
+      213211
+    ],
+    "prediction_events": 213211,
+    "batches": 833
+  },
+  "validation": {
+    "input_shape": [
+      27109,
+      2
+    ],
+    "target_shape": [
+      27109
+    ],
+    "prediction_events": 27109,
+    "batches": 106
+  }
+}

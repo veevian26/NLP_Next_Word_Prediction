@@ -1,0 +1,7 @@
+matching,split,1-2,3-4,5-9,10-19,20+
+exact,test,29,9,8,7,3
+exact,train,136,60,74,88,68
+exact,validation,22,13,6,4,0
+lowercase,test,31,9,8,7,3
+lowercase,train,135,63,74,88,68
+lowercase,validation,21,14,6,4,0

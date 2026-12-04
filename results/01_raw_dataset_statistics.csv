@@ -1,0 +1,9 @@
+,train,validation,test
+Sentences,12544.0,2001.0,2077.0
+Total tokens,204579.0,25149.0,25094.0
+Unique tokens,19674.0,5493.0,5629.0
+Empty sentences,0.0,0.0,0.0
+Duplicate sentences,810.0,88.0,106.0
+Average sentence length,16.31,12.57,12.08
+Minimum sentence length,1.0,1.0,1.0
+Maximum sentence length,159.0,75.0,81.0

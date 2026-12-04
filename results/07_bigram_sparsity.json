@@ -1,0 +1,11 @@
+{
+  "Context vocabulary size": 8554,
+  "Prediction vocabulary size": 8554,
+  "Theoretical bigrams": 73170916,
+  "Observed unique bigrams": 86621,
+  "Unobserved theoretical bigrams": 73084295,
+  "Bigram density (%)": 0.11838173516920303,
+  "Bigram sparsity (%)": 99.88161826483079,
+  "Singleton bigrams": 62912,
+  "Singleton bigram ratio (%)": 72.62903914755083
+}
